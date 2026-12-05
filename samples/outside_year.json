@@ -1,0 +1,61 @@
+{
+  "tax_year": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "first_qof_month": "2026-04",
+  "valuation_method": "afs",
+  "tests": [
+    {
+      "date": "2026-09-30",
+      "total_assets": "10000000.00",
+      "qozp": "7400000.00",
+      "excluded_contributions": [
+        {
+          "amount": "2000000.00",
+          "received": "2026-06-15",
+          "cash_held_from": "2026-06-22"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "total_assets": "100000.00",
+      "qozp": "86000.00",
+      "excluded_contributions": []
+    }
+  ],
+  "months": [],
+  "reasonable_cause": false,
+  "improvements": [
+    {
+      "id": "bldg-a",
+      "start_basis_building": "4000000.00",
+      "additions": "4000001.00",
+      "rural_zone": false,
+      "period_start": "2026-01-15",
+      "period_end": "2028-07-15"
+    },
+    {
+      "id": "bldg-b",
+      "start_basis_building": "4000000.00",
+      "additions": "2000000.00",
+      "rural_zone": true,
+      "period_start": "2026-02-01",
+      "period_end": "2028-06-30"
+    }
+  ],
+  "holidays": [],
+  "stated": {
+    "first_test_date": "2026-09-30",
+    "line9": "0.93",
+    "line12": "0.86",
+    "line14": "0.90",
+    "meets": true,
+    "penalty": "0.00",
+    "improvement": {
+      "bldg-a": true,
+      "bldg-b": true
+    }
+  }
+}
