@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+expect() { local want="$1"; shift; set +e; python3 -B -m qof_test_check "$@" >/dev/null 2>&1; local got=$?; set -e; if [ "$got" -ne "$want" ]; then echo "expected exit $want, got $got: $*" >&2; exit 1; fi; }
+expect 0 samples/valid.json
+expect 1 samples/fail.json
+expect 2 samples/bad_json.json
+expect 2 samples/outside_year.json
+echo "qof-test-check: ok"
